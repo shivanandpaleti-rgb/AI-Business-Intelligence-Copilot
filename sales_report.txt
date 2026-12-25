@@ -1,0 +1,4 @@
+Business Sales Report
+Product: Laptop
+Total Sales: 15000
+Status: Completed
